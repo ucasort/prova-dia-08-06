@@ -1,0 +1,29 @@
+{
+  "best_model": "HistGradientBoosting",
+  "cv_roc_auc": {
+    "LogisticRegression": {
+      "mean": 0.7274696967752066,
+      "std": 0.011167609007377078
+    },
+    "RandomForest": {
+      "mean": 0.7718980283400723,
+      "std": 0.004281403119470418
+    },
+    "HistGradientBoosting": {
+      "mean": 0.7827376977578926,
+      "std": 0.005547876815809198
+    }
+  },
+  "test_roc_auc": 0.7768,
+  "test_f1": 0.5387,
+  "confusion_matrix": [
+    [
+      3765,
+      908
+    ],
+    [
+      503,
+      824
+    ]
+  ]
+}
